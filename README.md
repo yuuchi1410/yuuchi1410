@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hiii 😆
+I'm new to github and currently learning python !
 
 <!--
 **yuuchi1410/yuuchi1410** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
