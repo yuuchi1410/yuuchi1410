@@ -1,17 +1,18 @@
-## Hiii 😆
-I'm new to github and currently learning python !
+# Hi, I'm Yu
 
-<!--
-**yuuchi1410/yuuchi1410** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Computer Science student at the **University of Edinburgh**, learning to build things with code.
 
-Here are some ideas to get you started:
+## What I'm up to
+- Learning **Python** (coursework, weekly quizzes and my own practice)
+- Getting comfortable with **Git, GitHub and VS Code**
+- Planning a web project: an interactive map of Edinburgh to help people find community and volunteer groups
+- Curious about the space between **design and tech**, including creative technology and AI-made animation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+My first portfolio projects are on their way. I'll pin them here once they're live.
+
+## Looking for
+A summer 2027 internship (April to August) in creative technology, design and tech, or software engineering.
+
+## Find me
+[LinkedIn](https://www.linkedin.com/in/yu-chiao-yang-b63b9830a/)
